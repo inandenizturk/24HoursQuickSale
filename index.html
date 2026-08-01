@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickSale - 24H Time-Sensitive Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>QuickSale</h1>
+        <p>24-Hour Time-Sensitive Marketplace</p>
+      </div>
+      <button id="connectWallet">Connect Wallet</button>
+    </header>
+    <section class="chart-container">
+      <div class="section-heading">
+        <div>
+          <h2>Price escalation</h2>
+          <p>Compounding at 0.3% per elapsed hour</p>
+        </div>
+        <div class="countdown">Time left: <strong id="countdown">24:00:00</strong></div>
+      </div>
+      <canvas id="priceChart" width="900" height="360" aria-label="Price graph over 24 hours"></canvas>
+    </section>
+    <section class="listing-card">
+      <div>
+        <span class="eyebrow">Urgent listing</span>
+        <h2>Moving Sale - Premium Furniture Set</h2>
+        <p>San Francisco, CA · One-day sale window</p>
+      </div>
+      <div class="price-block">
+        <span>Live price</span>
+        <strong id="livePrice">3.800 SOL</strong>
+        <small id="hoursElapsed">0.0 hours elapsed</small>
+      </div>
+    </section>
+    <section class="payout-card">
+      <div class="section-heading">
+        <div>
+          <h2>Seller payout</h2>
+          <p>Choose when you want the sale proceeds deposited.</p>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="instantPayout">
+          <span>Instant payout</span>
+        </label>
+      </div>
+      <div class="payout-grid">
+        <div><span>Mode</span><strong id="payoutMode">Within one day</strong></div>
+        <div><span>Commission</span><strong id="commission">8.00%</strong></div>
+        <div><span>Fee</span><strong id="commissionAmount">0.304 SOL</strong></div>
+        <div><span>Seller receives</span><strong id="netProceeds">3.496 SOL</strong></div>
+      </div>
+      <button id="listItem" class="primary">List Your Item</button>
+      <p id="status" class="status" role="status" aria-live="polite">Listing is ready for a 24-hour sale window.</p>
+    </section>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
